@@ -2,7 +2,36 @@
   "name": "@proangular/prettier-config",
   "version": "22.0.0",
   "description": "Shared Prettier configuration for Angular and TypeScript projects.",
+  "keywords": [
+    "angular",
+    "code-style",
+    "config",
+    "formatting",
+    "prettier",
+    "prettier-config",
+    "typescript"
+  ],
+  "homepage": "https://www.proangular.com",
+  "bugs": {
+    "url": "https://github.com/ProAngular/prettier-config/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ProAngular/prettier-config.git"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/proangular"
+  },
   "license": "MIT",
+  "author": "Pro Angular <webmaster@proangular.com>",
+  "contributors": [
+    {
+      "name": "Cody Tolene",
+      "email": "webmaster@codytolene.com",
+      "url": "https://www.codytolene.com"
+    }
+  ],
   "type": "module",
   "exports": {
     ".": "./index.json"
@@ -10,6 +39,9 @@
   "files": [
     "index.json"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "format": "prettier --write .",
     "format:check": "prettier --check .",
