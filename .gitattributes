@@ -1,0 +1,2 @@
+# Check files out with LF on every platform, as Prettier and the fixtures expect.
+* text=auto eol=lf

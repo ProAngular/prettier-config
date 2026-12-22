@@ -1,0 +1,6 @@
+@let size = screenSize();
+@switch (size) {
+@case (ScreenSizeEnum.DESKTOP) { <app-desktop-nav [items]="items()" (selected)="open($event)" class="navigation" /> }
+@case (ScreenSizeEnum.MOBILE) { <app-mobile-nav /> }
+@default never;
+}

@@ -1,0 +1,15 @@
+# Dependencies and caches
+node_modules/
+.cache/
+
+# Build and test output
+coverage/
+dist/
+*.bundle.*
+*.min.*
+
+# Logs
+*.log
+
+# Unformatted on purpose: the tests format these files
+fixtures/*.input.*

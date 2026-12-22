@@ -1,0 +1,70 @@
+{
+  "name": "@proangular/prettier-config",
+  "version": "22.0.0",
+  "description": "Shared Prettier configuration for Angular and TypeScript projects.",
+  "keywords": [
+    "angular",
+    "code-style",
+    "config",
+    "formatting",
+    "prettier",
+    "prettier-config",
+    "typescript"
+  ],
+  "homepage": "https://www.proangular.com",
+  "bugs": {
+    "url": "https://github.com/ProAngular/prettier-config/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ProAngular/prettier-config.git"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/proangular"
+  },
+  "license": "MIT",
+  "author": "Pro Angular <webmaster@proangular.com>",
+  "contributors": [
+    {
+      "name": "Cody Tolene",
+      "email": "webmaster@codytolene.com",
+      "url": "https://www.codytolene.com"
+    }
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.json"
+  },
+  "files": [
+    "index.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "update:packages:check": "ncu",
+    "update:packages:run": "ncu -u"
+  },
+  "engines": {
+    "node": ">=24.15.0 <25",
+    "npm": ">=12.2.2 <13"
+  },
+  "packageManager": "npm@12.2.2",
+  "peerDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
+    "prettier": "^3.10.3"
+  },
+  "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
+    "@types/node": "^24.19.5",
+    "npm-check-updates": "^23.1.1",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0",
+    "vitest": "^5.1.2"
+  }
+}
