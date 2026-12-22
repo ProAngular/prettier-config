@@ -1,0 +1,38 @@
+{
+  "name": "@proangular/prettier-config",
+  "version": "22.0.0",
+  "description": "Shared Prettier configuration for Angular and TypeScript projects.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.json"
+  },
+  "files": [
+    "index.json"
+  ],
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "update:packages:check": "ncu",
+    "update:packages:run": "ncu -u"
+  },
+  "engines": {
+    "node": ">=24.15.0 <25",
+    "npm": ">=12.2.2 <13"
+  },
+  "packageManager": "npm@12.2.2",
+  "peerDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
+    "prettier": "^3.10.3"
+  },
+  "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
+    "@types/node": "^24.19.5",
+    "npm-check-updates": "^23.1.1",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0",
+    "vitest": "^5.1.2"
+  }
+}
