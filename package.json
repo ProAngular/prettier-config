@@ -1,6 +1,6 @@
 {
   "name": "@proangular/prettier-config",
-  "version": "22.0.0",
+  "version": "22.1.0",
   "description": "Shared Prettier configuration for Angular and TypeScript projects.",
   "keywords": [
     "angular",
